@@ -104,3 +104,11 @@ Keep all four product documents aligned. Mark unvalidated implementation choices
 - App themes: both light and dark, switchable in Settings.
 - Visual direction: polished, restrained, premium; subtle motion only. Use real product screenshots in any future public-facing material and never depict unimplemented capabilities as available.
 - The previously explored marketing website, pricing presentation, waitlist, and launch assets are deferred until a V2 commercial decision.
+
+## V1 Release and Usage Decision (2026-12-29)
+- V1 is a complete personal-use release for the owner to install and test. It is not a reduced feature MVP.
+- V1 includes the full agreed functional scope in this document and in `SPEC.md`, including core Mac management and integrated AI-assisted development tools (Terminal, Xcode, Git, Docker, environment management, project editing, diagnostics, and automation), subject to the documented security and approval controls.
+- The product has exactly two application components in V1: a native macOS MacPilot app/Agent and the Android MacPilot companion app. Do not introduce a separate web dashboard, public SaaS backend, or third application.
+- Initial operation targets the owner's single MacBook Air M1 and personal Android device. Keep Tailscale as the private connectivity layer.
+- V1 is for personal testing; no public launch, paid subscription, pricing implementation, waitlist, or commercial onboarding is required.
+- Keep the approved premium brand identity and polished product UI. Commercial marketing, landing-page launch, pricing, and public positioning can be reconsidered for V2 after V1 has been used and validated.
