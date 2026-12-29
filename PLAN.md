@@ -133,3 +133,6 @@ The slices above describe the unified technical capability roadmap. Their first 
 
 ### V2 decision gate
 After personal validation, review reliability, security, usability, feature gaps, and real usage. Only then define commercial packaging, pricing, billing, public marketing, compatibility targets, onboarding, and launch scope. These remain undecided; do not assume the previously brainstormed options are final V2 decisions.
+
+## V1 Scope Clarification (Decision: 2026-12-29)
+V1 is a complete personal-use build, not a feature-reduced prototype. All slices in this plan, including the integrated AI assistant and advanced development tools, remain in V1 scope. The only V1 applications are the macOS MacPilot app/Agent and the Android companion app. Initial deployment is for one personal MacBook Air M1 and one Android device over Tailscale. No web dashboard, public SaaS backend, subscription billing, waitlist, or commercial launch flow is required. Keep the premium visual identity in the apps. Revisit public marketing, pricing, and commercial packaging only after the owner has tested V1 and decides whether to proceed with V2.
