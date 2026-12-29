@@ -81,3 +81,26 @@ Examples requiring confirmation include deleting or overwriting user data, perma
 - `TEST.md`: verification strategy and release gates.
 
 Keep all four product documents aligned. Mark unvalidated implementation choices as proposed; do not present planned or unverified integrations as implemented.
+
+
+## V1 Release and Validation Position
+- V1 is a private, personal-use build for the owner to install and test on one MacBook Air M1 with their own Android phone.
+- The immediate goal is to validate reliability, usability, security, and the end-to-end Mac management/AI workflows in real daily use.
+- Do not build commercial launch infrastructure in V1: no subscriptions, payment processing, pricing page, waitlist, public onboarding funnel, or launch campaign.
+- FreeLLMAPI usage remains tied to the owner's existing account/API key. Do not introduce a MacPilot-managed AI billing layer in V1.
+- Keep the product architecture and brand coherent enough to support a possible commercial V2, but do not implement V2 business features before V1 has been personally tested and proven useful.
+- V2 scope, target audience, pricing, billing, public launch, and marketing website are explicitly undecided and must be revisited after V1 validation.
+
+## Approved Brand and Product Design Direction
+- Design direction: hybrid of Apple-native simplicity, premium product presentation, and clear AI affordances.
+- Brand personality: distinctive hybrid — premium, simple, intelligent.
+- Positioning statement: all-in-one Mac management and AI assistant.
+- Intended future audience: general Mac users; V1 itself remains personal-use only.
+- Logo direction: unique abstract symbol paired with the MacPilot wordmark.
+- Primary brand color: Deep Violet `#6D28D9`.
+- Typography direction: SF Pro.
+- Brand voice: confident and intelligent.
+- Product slogan/headline: **Your Mac. Under Control.**
+- App themes: both light and dark, switchable in Settings.
+- Visual direction: polished, restrained, premium; subtle motion only. Use real product screenshots in any future public-facing material and never depict unimplemented capabilities as available.
+- The previously explored marketing website, pricing presentation, waitlist, and launch assets are deferred until a V2 commercial decision.
