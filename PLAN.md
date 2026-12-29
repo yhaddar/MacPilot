@@ -112,3 +112,24 @@
 - Sensitive/destructive operations require explicit user confirmation.
 - Core management and integrated AI workflows operate together over Tailscale.
 - Unresolved limitations and unvalidated architecture choices are documented accurately.
+
+
+## V1 Delivery Boundary — Personal Validation
+The slices above describe the unified technical capability roadmap. Their first delivery target is a private personal V1, not a commercial launch.
+
+### V1 priorities
+1. Audit the current repository and validate the actual architecture before implementation.
+2. Bring up a secure, reliable Mac Agent and Android pairing/connection flow for one MacBook Air M1.
+3. Deliver the core Mac management workflows needed for daily personal use.
+4. Integrate the AI assistant using the owner's existing FreeLLMAPI credentials, stored on the Mac side.
+5. Add safe, policy-controlled development tools in manageable vertical slices, prioritizing the workflows the owner can validate directly.
+6. Run the acceptance tests on the actual Mac and Android device, fix issues, and document limitations before calling V1 usable.
+
+### Explicit V1 exclusions
+- No subscriptions, payment processing, pricing UI, or commercial account management.
+- No waitlist, public landing page, public launch campaign, or customer acquisition work.
+- No multi-customer onboarding or fleet-management commitments beyond the initial personal Mac.
+- Do not start V2 commercial work until the owner has tested V1 and explicitly decides to proceed.
+
+### V2 decision gate
+After personal validation, review reliability, security, usability, feature gaps, and real usage. Only then define commercial packaging, pricing, billing, public marketing, compatibility targets, onboarding, and launch scope. These remain undecided; do not assume the previously brainstormed options are final V2 decisions.
