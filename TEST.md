@@ -116,3 +116,10 @@
 - Core Mac management and AI-assisted development workflows work together over the private network.
 - Performance, resource limits, recovery behavior, and seven-day retention are verified.
 - Documentation matches implemented behavior; unimplemented or unverified items remain clearly marked.
+
+## 10. V1 Scope and Product-Surface Acceptance
+- Confirm the deliverable contains exactly two app surfaces: macOS MacPilot app/Agent and Android companion app; no separate web dashboard or public SaaS service is required.
+- Confirm all functional areas in this test strategy remain included in V1, including core Mac management, AI chat/voice, controlled Terminal, Xcode, Git, Docker, development environments, project editing, diagnostics, and automation.
+- Confirm personal-use setup works with the initial single MacBook Air M1 and owner's Android device over Tailscale.
+- Confirm no subscription, pricing, waitlist, public signup, or commercial launch flow is required for V1 acceptance.
+- Validate the approved app branding and light/dark presentation in both apps without inventing unsupported features in screenshots or promotional material.
