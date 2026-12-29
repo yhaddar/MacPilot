@@ -120,3 +120,29 @@ These are included in the same MacPilot implementation roadmap and use the same 
 - Publicly exposed Agent endpoint.
 - Unattended destructive automation.
 - Multiple-device fleet management in the initial single-Mac release.
+
+
+## 12. V1 Personal Validation and Product Design Constraints
+### V1 audience and release
+- V1 is for the owner's personal use and hands-on testing only, initially with one MacBook Air M1 and one Android phone.
+- V1 must prioritize a dependable end-to-end experience over public launch or monetization.
+- Do not implement subscription management, payments, pricing screens, waitlist registration, public marketing pages, or launch-campaign functionality in V1.
+- AI requests use the owner's existing FreeLLMAPI account and API key; MacPilot does not collect AI subscription fees or manage user billing in V1.
+- Treat commercial distribution and multi-customer onboarding as V2 topics. Their requirements remain undecided until V1 has been validated.
+
+### Brand and visual design
+- Design language: Apple-native simplicity combined with premium product styling and clear AI interaction patterns.
+- Brand identity: distinctive hybrid; confident and intelligent voice.
+- Wordmark: abstract symbol + MacPilot name.
+- Primary color: Deep Violet `#6D28D9`; typography direction: SF Pro.
+- Slogan: **Your Mac. Under Control.**
+- Provide both light and dark themes, with a user-controlled setting.
+- Use subtle, purposeful motion; avoid visual clutter and generic dashboard patterns.
+- The app should communicate trust, privacy, and control without making unsupported security claims.
+- Any screenshots or product visuals must represent actual implemented UI and capabilities, not speculative V2 features.
+
+### Deferred until V2 review
+- Commercial pricing and subscription model.
+- Billing and customer-owned versus MacPilot-managed AI usage policy for customers other than the owner.
+- Landing page, waitlist, public launch messaging, and marketing campaign.
+- Broader compatibility and multi-user onboarding beyond the personally validated target.
