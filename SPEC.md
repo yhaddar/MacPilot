@@ -146,3 +146,11 @@ These are included in the same MacPilot implementation roadmap and use the same 
 - Billing and customer-owned versus MacPilot-managed AI usage policy for customers other than the owner.
 - Landing page, waitlist, public launch messaging, and marketing campaign.
 - Broader compatibility and multi-user onboarding beyond the personally validated target.
+
+## 12. V1 Product Delivery Boundary (Decision: 2026-12-29)
+- V1 is intended for the owner's personal use and testing, but it must contain the complete agreed functional scope of this specification. Personal-use status does not mean removing or postponing the advanced features listed in Section 8.
+- V1 consists of two apps only: (1) the macOS MacPilot app, which hosts the Mac Agent and local execution/security services; and (2) the Android MacPilot companion app. There is no separate web app or public SaaS service in V1.
+- Initial supported setup: one MacBook Air M1 and the owner's Android device, connected through Tailscale.
+- Do not implement subscription billing, pricing tiers, public waitlist, commercial account onboarding, or public launch flows in V1.
+- Preserve the approved brand and premium UI direction in both apps: hybrid Apple-native/premium/AI, light and dark themes, Deep Violet (#6D28D9), SF Pro typography, confident and intelligent voice, and the tagline “Your Mac. Under Control.”
+- V2 commercialisation decisions must be based on actual V1 testing and feedback; do not assume a price, billing cadence, public audience, or launch date now.
